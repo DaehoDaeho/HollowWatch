@@ -10,13 +10,6 @@ public class PlayerMovement2D : MonoBehaviour
     // Update에서 구한 입력 방향을 물리 단계까지 보관하기 위한 변수.
     private Vector2 moveDirection;
 
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
     // Update is called once per frame
     void Update()
     {

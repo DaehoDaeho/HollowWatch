@@ -10,6 +10,15 @@ public class PlayerMovement2D : MonoBehaviour
     // Update에서 구한 입력 방향을 물리 단계까지 보관하기 위한 변수.
     private Vector2 moveDirection;
 
+    private Animator animator;
+    private bool wasMoving;
+
+    private void Start()
+    {
+        // 스크립트가 부착되어 있는 오브젝트의 컴포넌트를 가져오는 메서드.
+        animator = GetComponent<Animator>();
+    }
+
     // Update is called once per frame
     void Update()
     {
@@ -21,6 +30,22 @@ public class PlayerMovement2D : MonoBehaviour
 
         // 대각선 이동 시 속도를 보정하기 위해 정규화를 통해 벡터의 길이를 1로 만든다.
         moveDirection = moveDirection.normalized;
+
+        bool isMoving = moveDirection != Vector2.zero; // x, y가 모두 0인 벡터.
+        if(isMoving != wasMoving)
+        {
+            if (isMoving == true)
+            {
+                animator.Play("Base Layer.Walk", 0, 0.0f);
+            }
+            else
+            {
+                animator.Play("Base Layer.Stand", 0, 0.0f);
+            }
+
+            wasMoving = isMoving;
+        }
+        
     }
 
     private void FixedUpdate()

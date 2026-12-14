@@ -1,0 +1,28 @@
+using UnityEngine;
+
+public class EnemyFollow2D : MonoBehaviour
+{
+    public Transform target;
+    public float moveSpeed = 1.5f;
+
+    private Rigidbody2D rb;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
+
+    private void FixedUpdate()
+    {
+        if(target == null)
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
+
+        // 방향 계산.
+        Vector2 direction = (Vector2)target.position - rb.position;
+        rb.linearVelocity = direction.normalized * moveSpeed;
+    }
+}

@@ -747,6 +747,7 @@ GameObject:
   - component: {fileID: 2053563768}
   - component: {fileID: 2053563769}
   - component: {fileID: 2053563770}
+  - component: {fileID: 2053563771}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -778,7 +779,7 @@ Rigidbody2D:
     serializedVersion: 2
     m_Bits: 0
   m_Interpolate: 0
-  m_SleepingMode: 1
+  m_SleepingMode: 0
   m_CollisionDetection: 0
   m_Constraints: 4
 --- !u!212 &2053563764
@@ -956,6 +957,23 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 512
+--- !u!114 &2053563771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2053563762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aed03395e09e8e641bcc115c2fe1a899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameFlow2D
+  maxHealth: 5
+  contactDamage: 1
+  damageInterval: 1
+  survivalTime: 30
+  enemySpawner: {fileID: 1728833600}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

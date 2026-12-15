@@ -13,10 +13,13 @@ public class PlayerMovement2D : MonoBehaviour
     private Animator animator;
     private bool wasMoving;
 
+    private SpriteRenderer spriteRenderer;
+
     private void Start()
     {
         // 스크립트가 부착되어 있는 오브젝트의 컴포넌트를 가져오는 메서드.
         animator = GetComponent<Animator>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     // Update is called once per frame
@@ -46,6 +49,14 @@ public class PlayerMovement2D : MonoBehaviour
             wasMoving = isMoving;
         }
         
+        if(moveDirection.x < 0.0f)
+        {
+            spriteRenderer.flipX = true;
+        }
+        else if(moveDirection.x > 0.0f)
+        {
+            spriteRenderer.flipX = false;
+        }
     }
 
     private void FixedUpdate()

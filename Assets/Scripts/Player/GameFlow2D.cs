@@ -59,7 +59,9 @@ public class GameFlow2D : MonoBehaviour
         }
 
         health = Mathf.Max(0, health - contactDamage);
-        if(health <= 0)
+        nextDamageTime = Time.time + damageInterval;
+
+        if (health <= 0)
         {
             // 사망했으므로 게임 오버 처리.
             EndGame("You Lose!!!");

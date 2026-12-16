@@ -5,6 +5,13 @@ public class EnemySpawner : MonoBehaviour
     public EnemyFollow2D enemyPrefab;
     public Transform target;
     public float spawnInterval = 2.0f;
+
+    public float minSpawnDistance = 12.0f;
+    public float maxSpawnDistance = 16.0f;
+    public float spawnClearance = 0.75f;
+    public LayerMask obstacleLayer;
+    public int maxSpawnAttempts = 12;
+
     private float elapsed;
     
     // Update is called once per frame
@@ -23,7 +30,39 @@ public class EnemySpawner : MonoBehaviour
 
         elapsed = 0.0f;
 
-        EnemyFollow2D enemy = Instantiate(enemyPrefab, transform.position, Quaternion.identity);
-        enemy.target = target;
+        Vector2 center = target.position;
+        for(int i=0; i<maxSpawnAttempts; i++)
+        {
+            Vector2 direction = Random.insideUnitCircle.normalized;
+            if(direction == Vector2.zero)
+            {
+                continue;
+            }
+
+            float distance = Random.Range(minSpawnDistance, maxSpawnDistance);
+
+            Vector2 offset = direction * distance;
+
+            Vector2 spawnPosition = center + offset;
+
+            Collider2D obstacle = Physics2D.OverlapCircle(spawnPosition, spawnClearance, obstacleLayer);
+            if(obstacle != null)
+            {
+                continue;
+            }
+
+            EnemyFollow2D enemy = Instantiate(enemyPrefab, spawnPosition, Quaternion.identity);
+            enemy.target = target;
+            return;
+        }
+    }
+
+    void OnDrawGizmos()
+    {
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireSphere(target.position, minSpawnDistance);
+
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawWireSphere(target.position, maxSpawnDistance);
     }
 }

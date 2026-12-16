@@ -11,8 +11,7 @@ public class PlayerMovement2D : MonoBehaviour
     private Vector2 moveDirection;
 
     private Animator animator;
-    private bool wasMoving;
-
+    
     private SpriteRenderer spriteRenderer;
 
     private void Start()
@@ -35,19 +34,7 @@ public class PlayerMovement2D : MonoBehaviour
         moveDirection = moveDirection.normalized;
 
         bool isMoving = moveDirection != Vector2.zero; // x, y가 모두 0인 벡터.
-        if(isMoving != wasMoving)
-        {
-            if (isMoving == true)
-            {
-                animator.Play("Base Layer.Walk", 0, 0.0f);
-            }
-            else
-            {
-                animator.Play("Base Layer.Stand", 0, 0.0f);
-            }
-
-            wasMoving = isMoving;
-        }
+        animator.SetBool("isMoving", isMoving);
         
         if(moveDirection.x < 0.0f)
         {

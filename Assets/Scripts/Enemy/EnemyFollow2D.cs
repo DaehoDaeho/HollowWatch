@@ -6,11 +6,28 @@ public class EnemyFollow2D : MonoBehaviour
     public float moveSpeed = 1.5f;
 
     private Rigidbody2D rb;
+    private SpriteRenderer spriteRenderer;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+    }
+
+    void Update()
+    {
+        if(target != null && spriteRenderer != null)
+        {
+            if(target.position.x > transform.position.x)
+            {
+                spriteRenderer.flipX = false;
+            }
+            else if(target.position.x < transform.position.x)
+            {
+                spriteRenderer.flipX = true;
+            }
+        }
     }
 
     private void FixedUpdate()

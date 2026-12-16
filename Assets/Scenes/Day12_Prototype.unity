@@ -578,6 +578,13 @@ MonoBehaviour:
   enemyPrefab: {fileID: 8122517446902980287, guid: 508423a532bca154cb665d5434dbfe17, type: 3}
   target: {fileID: 2053563765}
   spawnInterval: 2
+  minSpawnDistance: 12
+  maxSpawnDistance: 16
+  spawnClearance: 0.75
+  obstacleLayer:
+    serializedVersion: 2
+    m_Bits: 768
+  maxSpawnAttempts: 12
 --- !u!4 &1728833601
 Transform:
   m_ObjectHideFlags: 0
@@ -972,7 +979,7 @@ MonoBehaviour:
   maxHealth: 5
   contactDamage: 1
   damageInterval: 1
-  survivalTime: 30
+  survivalTime: 10000
   enemySpawner: {fileID: 1728833600}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

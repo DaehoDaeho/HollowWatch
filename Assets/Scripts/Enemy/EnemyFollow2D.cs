@@ -5,8 +5,16 @@ public class EnemyFollow2D : MonoBehaviour
     public Transform target;
     public float moveSpeed = 1.5f;
 
+    public int maxHealth = 3;
+    public EnemyHealth health;
+
     private Rigidbody2D rb;
     private SpriteRenderer spriteRenderer;
+
+    void Awake()
+    {
+        health = new EnemyHealth(maxHealth);
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

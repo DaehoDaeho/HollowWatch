@@ -4,6 +4,9 @@ public class PlayerAutoAttack : MonoBehaviour
 {
     public float attackRange = 2.5f;
     public float attackInterval = 1.0f;
+
+    public int attackDamage = 1;
+
     public LayerMask enemyLayer;
 
     private float elapsed;
@@ -40,7 +43,18 @@ public class PlayerAutoAttack : MonoBehaviour
 
         if(nearest != null)
         {
-            Destroy(nearest.gameObject);
+            EnemyFollow2D enemy = nearest.GetComponent<EnemyFollow2D>();
+            if(enemy != null)
+            {
+                enemy.health.currentHealth = Mathf.Max(0, enemy.health.currentHealth - attackDamage);
+
+                Debug.Log("Enemy HP: " + enemy.health.currentHealth);
+
+                if(enemy.health.IsDefeated() == true)
+                {
+                    Destroy(nearest.gameObject);
+                }
+            }
         }
     }
 }

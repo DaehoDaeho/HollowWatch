@@ -4,12 +4,12 @@ using UnityEngine.SceneManagement;
 
 public class GameFlow2D : MonoBehaviour
 {
-    public int maxHealth = 5;
-    public int contactDamage = 1;
-    public float damageInterval = 1.0f;
-    public float survivalTime = 30.0f;
+    [SerializeField] private int maxHealth = 5;
+    [SerializeField] private int contactDamage = 1;
+    [SerializeField] private float damageInterval = 1.0f;
+    [SerializeField] private float survivalTime = 30.0f;
 
-    public EnemySpawner enemySpawner;
+    [SerializeField] private EnemySpawner enemySpawner;
 
     private int health;
     private float nextDamageTime;

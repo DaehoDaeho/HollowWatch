@@ -6,7 +6,7 @@ public class EnemyFollow2D : MonoBehaviour
     public float moveSpeed = 1.5f;
 
     public int maxHealth = 3;
-    public EnemyHealth health;
+    private EnemyHealth health;
 
     private Rigidbody2D rb;
     private SpriteRenderer spriteRenderer;
@@ -49,5 +49,21 @@ public class EnemyFollow2D : MonoBehaviour
         // 방향 계산.
         Vector2 direction = (Vector2)target.position - rb.position;
         rb.linearVelocity = direction.normalized * moveSpeed;
+    }
+
+    public void TakeDamage(int damage)
+    {
+        if(health.IsDefeated() == true)
+        {
+            return;
+        }
+
+        health.TakeDamage(damage);
+        Debug.Log("Enemy HP: " + health.GetCurrentHealth());
+
+        if (health.IsDefeated() == true)
+        {
+            Destroy(gameObject);
+        }
     }
 }

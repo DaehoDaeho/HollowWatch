@@ -46,14 +46,7 @@ public class PlayerAutoAttack : MonoBehaviour
             EnemyFollow2D enemy = nearest.GetComponent<EnemyFollow2D>();
             if(enemy != null)
             {
-                enemy.health.currentHealth = Mathf.Max(0, enemy.health.currentHealth - attackDamage);
-
-                Debug.Log("Enemy HP: " + enemy.health.currentHealth);
-
-                if(enemy.health.IsDefeated() == true)
-                {
-                    Destroy(nearest.gameObject);
-                }
+                enemy.TakeDamage(attackDamage);
             }
         }
     }

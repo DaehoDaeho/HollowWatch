@@ -961,6 +961,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAutoAttack
   attackRange: 2.5
   attackInterval: 1
+  attackDamage: 1
   enemyLayer:
     serializedVersion: 2
     m_Bits: 512
@@ -979,8 +980,8 @@ MonoBehaviour:
   maxHealth: 5
   contactDamage: 1
   damageInterval: 1
-  survivalTime: 10000
-  enemySpawner: {fileID: 1728833600}
+  survivalTime: 10
+  enemySpawner: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

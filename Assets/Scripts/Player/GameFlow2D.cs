@@ -63,7 +63,7 @@ public class GameFlow2D : MonoBehaviour
 
         if (health <= 0)
         {
-            // 사망했으므로 게임 오버 처리.
+            // 사망했으므로 게임 오버 처리.            
             EndGame("You Lose!!!");
         }
     }
@@ -102,9 +102,36 @@ public class GameFlow2D : MonoBehaviour
         resultText = result;
 
         // 플레이어의 이동, 자동 공격, 적 생성 기능을 비활성화.
-        GetComponent<PlayerMovement2D>().enabled = false;
-        GetComponent<PlayerAutoAttack>().enabled = false;
-        enemySpawner.enabled = false;
+        //GetComponent<PlayerMovement2D>().enabled = false;
+        PlayerMovement2D movement = GetComponent<PlayerMovement2D>();
+        //GetComponent<PlayerAutoAttack>().enabled = false;
+        PlayerAutoAttack attack = GetComponent<PlayerAutoAttack>();
+        if(movement != null)
+        {
+            movement.enabled = false;
+        }
+        else
+        {
+            Debug.LogWarning("PlayerMovement2D 컴포넌트 참조 연결 실패");
+        }
+
+        if(attack != null)
+        {
+            attack.enabled = false;
+        }
+        else
+        {
+            Debug.LogWarning("PlayerAutoAttack 컴포넌트 참조 연결 실패");
+        }
+
+        if(enemySpawner != null)
+        {
+            enemySpawner.enabled = false;
+        }
+        else
+        {
+            Debug.LogWarning("EnemySpawner 컴포넌트 참조 연결 실패");
+        }
 
         // 게임 시간을 멈춘다.
         Time.timeScale = 0.0f;

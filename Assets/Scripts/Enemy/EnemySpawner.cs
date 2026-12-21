@@ -52,7 +52,12 @@ public class EnemySpawner : MonoBehaviour
             }
 
             EnemyFollow2D enemy = Instantiate(enemyPrefab, spawnPosition, Quaternion.identity);
-            enemy.target = target;
+
+            if(enemy != null)
+            {
+
+            }
+            
             return;
         }
     }

@@ -58,11 +58,18 @@ public class EnemyFollow2D : MonoBehaviour
             return;
         }
 
+        if(damage <= 0)
+        {
+            Debug.LogWarning("잘못된 대미지 값이 넘어왔다: " + damage);
+            return;
+        }
+
         health.TakeDamage(damage);
         Debug.Log("Enemy HP: " + health.GetCurrentHealth());
 
         if (health.IsDefeated() == true)
         {
+            Debug.Log("적 처치");
             Destroy(gameObject);
         }
     }

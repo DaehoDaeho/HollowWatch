@@ -980,8 +980,8 @@ MonoBehaviour:
   maxHealth: 5
   contactDamage: 1
   damageInterval: 1
-  survivalTime: 10
-  enemySpawner: {fileID: 0}
+  survivalTime: 30
+  enemySpawner: {fileID: 1728833600}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

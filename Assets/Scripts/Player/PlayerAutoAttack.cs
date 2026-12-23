@@ -9,6 +9,8 @@ public class PlayerAutoAttack : MonoBehaviour
 
     public LayerMask enemyLayer;
 
+    [SerializeField] private Projectile2D projectilePrefab;
+
     private float elapsed;
 
     // Update is called once per frame
@@ -24,6 +26,12 @@ public class PlayerAutoAttack : MonoBehaviour
 
     private void Attack()
     {
+        if(projectilePrefab == null)
+        {
+            Debug.LogWarning("투사체 프리팹을 참조하고 있지 않음");
+            return;
+        }
+
         Vector2 center = transform.position;
         Collider2D[] enemies = Physics2D.OverlapCircleAll(center, attackRange, enemyLayer);
 
@@ -46,7 +54,14 @@ public class PlayerAutoAttack : MonoBehaviour
             EnemyFollow2D enemy = nearest.GetComponent<EnemyFollow2D>();
             if(enemy != null)
             {
-                enemy.TakeDamage(attackDamage);
+                Vector2 direction = (Vector2)enemy.transform.position - center;
+                if(direction == Vector2.zero)
+                {
+                    return;
+                }
+
+                Projectile2D projectile = Instantiate(projectilePrefab, transform.position, Quaternion.identity);
+                projectile.Launch(direction, attackDamage);
             }
         }
     }

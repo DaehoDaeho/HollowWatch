@@ -281,7 +281,7 @@ GameObject:
   - component: {fileID: 1171297917}
   - component: {fileID: 1171297916}
   - component: {fileID: 1171297915}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -611,7 +611,7 @@ GameObject:
   - component: {fileID: 1958326835}
   - component: {fileID: 1958326834}
   - component: {fileID: 1958326833}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -755,7 +755,7 @@ GameObject:
   - component: {fileID: 2053563769}
   - component: {fileID: 2053563770}
   - component: {fileID: 2053563771}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -959,12 +959,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f24bf6fa6f4bb4a4eaeef3d358d89e64, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAutoAttack
-  attackRange: 2.5
+  attackRange: 8
   attackInterval: 1
   attackDamage: 1
   enemyLayer:
     serializedVersion: 2
     m_Bits: 512
+  projectilePrefab: {fileID: 6466806685751085702, guid: 8b1d4381533e73f48bd91bbbfaae47c5, type: 3}
 --- !u!114 &2053563771
 MonoBehaviour:
   m_ObjectHideFlags: 0

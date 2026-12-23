@@ -55,7 +55,7 @@ public class EnemySpawner : MonoBehaviour
 
             if(enemy != null)
             {
-
+                enemy.target = target;
             }
             
             return;

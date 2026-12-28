@@ -8,13 +8,13 @@ public class EnemyFollow2D : EnemyBase2D
     private Rigidbody2D rb;
     private SpriteRenderer spriteRenderer;
 
-    void Awake()
+    protected void Awake()
     {
         base.InitializeHealth();
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    protected void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
@@ -35,7 +35,7 @@ public class EnemyFollow2D : EnemyBase2D
         }
     }
 
-    private void FixedUpdate()
+    protected private void FixedUpdate()
     {
         if(target == null)
         {

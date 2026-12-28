@@ -12,7 +12,7 @@ public class EnemyBase2D : MonoBehaviour
         health = new EnemyHealth(maxHealth);
     }
 
-    public void TakeDamage(int damage)
+    public virtual void TakeDamage(int damage)
     {
         if(health.IsDefeated() == true)
         {

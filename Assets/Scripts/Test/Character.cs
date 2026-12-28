@@ -1,0 +1,10 @@
+using UnityEditor.Experimental.GraphView;
+using UnityEngine;
+
+public class Character : MonoBehaviour
+{
+    public virtual void Attack()
+    {
+        
+    }
+}

@@ -51,7 +51,7 @@ public class PlayerAutoAttack : MonoBehaviour
 
         if(nearest != null)
         {
-            EnemyFollow2D enemy = nearest.GetComponent<EnemyFollow2D>();
+            EnemyBase2D enemy = nearest.GetComponent<EnemyBase2D>();
             if(enemy != null)
             {
                 Vector2 direction = (Vector2)enemy.transform.position - center;

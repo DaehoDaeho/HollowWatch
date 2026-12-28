@@ -575,7 +575,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d128505706389347bb2bf3e633d31bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
-  enemyPrefab: {fileID: 8122517446902980287, guid: 508423a532bca154cb665d5434dbfe17, type: 3}
+  enemyPrefab: {fileID: 9191877783221658935, guid: 5d8fcd5256e17204d9fa35806a23ec6d, type: 3}
   target: {fileID: 2053563765}
   spawnInterval: 2
   minSpawnDistance: 12
@@ -961,7 +961,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAutoAttack
   attackRange: 8
   attackInterval: 1
-  attackDamage: 1
+  attackDamage: 3
   enemyLayer:
     serializedVersion: 2
     m_Bits: 512

@@ -36,7 +36,7 @@ public class Projectile2D : MonoBehaviour
             return;
         }
 
-        EnemyBase2D enemy = collision.GetComponent<EnemyBase2D>();
+        IDamageable enemy = collision.GetComponent<IDamageable>();
         if(enemy == null)
         {
             return;

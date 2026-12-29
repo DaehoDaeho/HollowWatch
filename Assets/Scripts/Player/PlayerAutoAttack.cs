@@ -40,6 +40,12 @@ public class PlayerAutoAttack : MonoBehaviour
 
         for(int i=0; i<enemies.Length; i++)
         {
+            IDamageable enemy = enemies[i].GetComponent<IDamageable>();
+            if(enemy == null)
+            {
+                continue;
+            }
+
             float distance = Vector2.Distance(center, enemies[i].transform.position);
 
             if(distance <= bestDistance)
@@ -51,18 +57,14 @@ public class PlayerAutoAttack : MonoBehaviour
 
         if(nearest != null)
         {
-            EnemyBase2D enemy = nearest.GetComponent<EnemyBase2D>();
-            if(enemy != null)
+            Vector2 direction = (Vector2)nearest.transform.position - center;
+            if (direction == Vector2.zero)
             {
-                Vector2 direction = (Vector2)enemy.transform.position - center;
-                if(direction == Vector2.zero)
-                {
-                    return;
-                }
-
-                Projectile2D projectile = Instantiate(projectilePrefab, transform.position, Quaternion.identity);
-                projectile.Launch(direction, attackDamage);
+                return;
             }
+
+            Projectile2D projectile = Instantiate(projectilePrefab, transform.position, Quaternion.identity);
+            projectile.Launch(direction, attackDamage);
         }
     }
 }

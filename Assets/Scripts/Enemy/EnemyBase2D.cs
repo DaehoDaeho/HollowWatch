@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-public class EnemyBase2D : MonoBehaviour
+public class EnemyBase2D : MonoBehaviour, IDamageable
 {
     [SerializeField] private int maxHealth = 3;
 

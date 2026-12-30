@@ -3,6 +3,7 @@ using UnityEngine;
 public class EnemySpawner : MonoBehaviour
 {
     public EnemyFollow2D enemyPrefab;
+    [SerializeField] EnemyFollow2D armoredEnemyPrefab;
     public Transform target;
     public float spawnInterval = 2.0f;
 
@@ -51,7 +52,14 @@ public class EnemySpawner : MonoBehaviour
                 continue;
             }
 
-            EnemyFollow2D enemy = Instantiate(enemyPrefab, spawnPosition, Quaternion.identity);
+            EnemyFollow2D selectedPrefab = enemyPrefab;
+
+            if (Random.Range(0, 2) == 1)
+            {
+                selectedPrefab = armoredEnemyPrefab;
+            }
+
+            EnemyFollow2D enemy = Instantiate(selectedPrefab, spawnPosition, Quaternion.identity);
 
             if(enemy != null)
             {

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 58ab16649f2ad714c84e141545b74917
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 410742
+  packageName: Riker Blue 2D Animated Spine Character
+  packageVersion: 1.0.0.1
+  assetPath: Assets/Gamelauncher Studio/Riker Blue/Animation/Kane_Controller.controller
+  uploadId: 1003634

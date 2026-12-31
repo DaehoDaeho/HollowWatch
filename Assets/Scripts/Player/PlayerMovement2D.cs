@@ -10,15 +10,15 @@ public class PlayerMovement2D : MonoBehaviour
     // Update에서 구한 입력 방향을 물리 단계까지 보관하기 위한 변수.
     private Vector2 moveDirection;
 
-    private Animator animator;
+    //private Animator animator;
     
-    private SpriteRenderer spriteRenderer;
+    //private SpriteRenderer spriteRenderer;
 
     private void Start()
     {
         // 스크립트가 부착되어 있는 오브젝트의 컴포넌트를 가져오는 메서드.
-        animator = GetComponent<Animator>();
-        spriteRenderer = GetComponent<SpriteRenderer>();
+        //animator = GetComponent<Animator>();
+        //spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     // Update is called once per frame
@@ -34,21 +34,26 @@ public class PlayerMovement2D : MonoBehaviour
         moveDirection = moveDirection.normalized;
 
         bool isMoving = moveDirection != Vector2.zero; // x, y가 모두 0인 벡터.
-        animator.SetBool("isMoving", isMoving);
+        //animator.SetBool("isMoving", isMoving);
         
-        if(moveDirection.x < 0.0f)
-        {
-            spriteRenderer.flipX = true;
-        }
-        else if(moveDirection.x > 0.0f)
-        {
-            spriteRenderer.flipX = false;
-        }
+        //if(moveDirection.x < 0.0f)
+        //{
+        //    spriteRenderer.flipX = true;
+        //}
+        //else if(moveDirection.x > 0.0f)
+        //{
+        //    spriteRenderer.flipX = false;
+        //}
     }
 
     private void FixedUpdate()
     {
         // 물리 기반 이동에서는 Time.deltaTime을 곱하지 않아도 된다.
         rb.linearVelocity = moveDirection * moveSpeed;
+    }
+
+    public Vector2 GetMoveDirection()
+    {
+        return moveDirection;
     }
 }

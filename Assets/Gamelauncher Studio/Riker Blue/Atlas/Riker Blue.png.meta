@@ -1,0 +1,1138 @@
+fileFormatVersion: 2
+guid: d1a1e762058d5dc408edcc3c16f9586d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4850166886305972923
+    second: Riker Blue_0
+  - first:
+      213: -5756756499130020263
+    second: Riker Blue_1
+  - first:
+      213: 2179077643529091688
+    second: Riker Blue_2
+  - first:
+      213: -674596917647378701
+    second: Riker Blue_3
+  - first:
+      213: -2872679059902739142
+    second: Riker Blue_4
+  - first:
+      213: -3907892019103955147
+    second: Riker Blue_5
+  - first:
+      213: 4326649078772038737
+    second: Riker Blue_6
+  - first:
+      213: 3693041340837346696
+    second: Riker Blue_7
+  - first:
+      213: 7487016957261379944
+    second: Riker Blue_8
+  - first:
+      213: -4039889641834884339
+    second: Riker Blue_9
+  - first:
+      213: 2429087517034773255
+    second: Riker Blue_10
+  - first:
+      213: 4435660815302931386
+    second: Riker Blue_11
+  - first:
+      213: -3528884891677984995
+    second: Riker Blue_12
+  - first:
+      213: -567847972834244738
+    second: Riker Blue_13
+  - first:
+      213: -2247273054483850715
+    second: Riker Blue_14
+  - first:
+      213: -7283852274161185291
+    second: Riker Blue_15
+  - first:
+      213: 1830825112723877000
+    second: Riker Blue_16
+  - first:
+      213: 4789544451992751663
+    second: Riker Blue_17
+  - first:
+      213: -6776764335954534768
+    second: Riker Blue_18
+  - first:
+      213: 6230979138008703584
+    second: Riker Blue_19
+  - first:
+      213: 4697920096662772152
+    second: Riker Blue_20
+  - first:
+      213: -3865434793149406494
+    second: Riker Blue_21
+  - first:
+      213: -2147233076756091167
+    second: Riker Blue_22
+  - first:
+      213: 3099914984274482341
+    second: Riker Blue_23
+  - first:
+      213: 4489812438700402820
+    second: Riker Blue_24
+  - first:
+      213: -8447115025590302479
+    second: Riker Blue_25
+  - first:
+      213: 4427426734708445725
+    second: Riker Blue_26
+  - first:
+      213: 5785175421531136558
+    second: Riker Blue_27
+  - first:
+      213: 4951192952860645556
+    second: Riker Blue_28
+  - first:
+      213: -2618900924656702650
+    second: Riker Blue_29
+  - first:
+      213: -7835406606143264730
+    second: Riker Blue_30
+  - first:
+      213: 603852914849005025
+    second: Riker Blue_31
+  - first:
+      213: -3938693861077729061
+    second: Riker Blue_32
+  - first:
+      213: 8896003494415192257
+    second: Riker Blue_33
+  - first:
+      213: 3030349743478784121
+    second: Riker Blue_34
+  - first:
+      213: 4510830285346151321
+    second: Riker Blue_35
+  - first:
+      213: 4280174639468209657
+    second: Riker Blue_36
+  - first:
+      213: 7715294947283973152
+    second: Riker Blue_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Riker Blue_0
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 1204
+        width: 238
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb241a7f5114f4340800000000000000
+      internalID: 4850166886305972923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_1
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1443
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e0fe2f674eb10b0800000000000000
+      internalID: -5756756499130020263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_2
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1351
+        width: 725
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86afb805293ad3e10800000000000000
+      internalID: 2179077643529091688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1409
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6fd057da953a6f0800000000000000
+      internalID: -674596917647378701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_4
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1407
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d4bc87d913228d0800000000000000
+      internalID: -2872679059902739142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_5
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1128
+        width: 585
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53789bcd9e064c9c0800000000000000
+      internalID: -3907892019103955147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_6
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1395
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c7affd9685b0c30800000000000000
+      internalID: 4326649078772038737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_7
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1167
+        width: 36
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d317d6881504330800000000000000
+      internalID: 3693041340837346696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_8
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1167
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869f3e4314a37e760800000000000000
+      internalID: 7487016957261379944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_9
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 1002
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03d6a666cd6fe7c0800000000000000
+      internalID: -4039889641834884339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_10
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 991
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b71351a3ad5b120800000000000000
+      internalID: 2429087517034773255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_11
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 785
+        width: 479
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab33048a202ae8d30800000000000000
+      internalID: 4435660815302931386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_12
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 999
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d177a4a43e1e60fc0800000000000000
+      internalID: -3528884891677984995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_13
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 775
+        width: 461
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e770accf6499e18f0800000000000000
+      internalID: -567847972834244738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_14
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 786
+        width: 556
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ade22401510d0e0800000000000000
+      internalID: -2247273054483850715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_15
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 396
+        width: 141
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd833ab2fe8aea90800000000000000
+      internalID: -7283852274161185291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_16
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 424
+        width: 83
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c65c96db5686910800000000000000
+      internalID: 1830825112723877000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_17
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 415
+        width: 83
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e88f09d41e77240800000000000000
+      internalID: 4789544451992751663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_18
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 421
+        width: 398
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ed4e4cdb814f1a0800000000000000
+      internalID: -6776764335954534768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_19
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 444
+        width: 398
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062e0eb4382e87650800000000000000
+      internalID: 6230979138008703584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_20
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 446
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9d0c0ff6d523140800000000000000
+      internalID: 4697920096662772152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_21
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 444
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2e4eb19873b5ac0800000000000000
+      internalID: -3865434793149406494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_22
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 423
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eeebf9a4ee7332e0800000000000000
+      internalID: -2147233076756091167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_23
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 421
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4579f014c150b20800000000000000
+      internalID: 3099914984274482341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_24
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 206
+        width: 162
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4882edcff940f4e30800000000000000
+      internalID: 4489812438700402820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_25
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 228
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f843d293a1d5ca80800000000000000
+      internalID: -8447115025590302479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_26
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 222
+        width: 160
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d125d5f5821617d30800000000000000
+      internalID: 4427426734708445725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_27
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 222
+        width: 157
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e222fab0562194050800000000000000
+      internalID: 5785175421531136558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_28
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 223
+        width: 157
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b81da112cb26b440800000000000000
+      internalID: 4951192952860645556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_29
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 233
+        width: 85
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b25eb0c7bc7abd0800000000000000
+      internalID: -2618900924656702650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_30
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 248
+        width: 85
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628e41a943b034390800000000000000
+      internalID: -7835406606143264730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_31
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1
+        width: 88
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1edb826d601516800800000000000000
+      internalID: 603852914849005025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_32
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 5
+        width: 97
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0437b2dc2f659c0800000000000000
+      internalID: -3938693861077729061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_33
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1
+        width: 93
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0504d8b04f47b70800000000000000
+      internalID: 8896003494415192257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_34
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 54
+        width: 161
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970cf354907fd0a20800000000000000
+      internalID: 3030349743478784121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_35
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 54
+        width: 161
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b9120ce30b99e30800000000000000
+      internalID: 4510830285346151321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_36
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 41
+        width: 170
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f56322482c366b30800000000000000
+      internalID: 4280174639468209657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Riker Blue_37
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 44
+        width: 162
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0243a3e80eb321b60800000000000000
+      internalID: 7715294947283973152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Riker Blue_0: 4850166886305972923
+      Riker Blue_1: -5756756499130020263
+      Riker Blue_10: 2429087517034773255
+      Riker Blue_11: 4435660815302931386
+      Riker Blue_12: -3528884891677984995
+      Riker Blue_13: -567847972834244738
+      Riker Blue_14: -2247273054483850715
+      Riker Blue_15: -7283852274161185291
+      Riker Blue_16: 1830825112723877000
+      Riker Blue_17: 4789544451992751663
+      Riker Blue_18: -6776764335954534768
+      Riker Blue_19: 6230979138008703584
+      Riker Blue_2: 2179077643529091688
+      Riker Blue_20: 4697920096662772152
+      Riker Blue_21: -3865434793149406494
+      Riker Blue_22: -2147233076756091167
+      Riker Blue_23: 3099914984274482341
+      Riker Blue_24: 4489812438700402820
+      Riker Blue_25: -8447115025590302479
+      Riker Blue_26: 4427426734708445725
+      Riker Blue_27: 5785175421531136558
+      Riker Blue_28: 4951192952860645556
+      Riker Blue_29: -2618900924656702650
+      Riker Blue_3: -674596917647378701
+      Riker Blue_30: -7835406606143264730
+      Riker Blue_31: 603852914849005025
+      Riker Blue_32: -3938693861077729061
+      Riker Blue_33: 8896003494415192257
+      Riker Blue_34: 3030349743478784121
+      Riker Blue_35: 4510830285346151321
+      Riker Blue_36: 4280174639468209657
+      Riker Blue_37: 7715294947283973152
+      Riker Blue_4: -2872679059902739142
+      Riker Blue_5: -3907892019103955147
+      Riker Blue_6: 4326649078772038737
+      Riker Blue_7: 3693041340837346696
+      Riker Blue_8: 7487016957261379944
+      Riker Blue_9: -4039889641834884339
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 410742
+  packageName: Riker Blue 2D Animated Spine Character
+  packageVersion: 1.0.0.1
+  assetPath: Assets/Gamelauncher Studio/Riker Blue/Atlas/Riker Blue.png
+  uploadId: 1003634
